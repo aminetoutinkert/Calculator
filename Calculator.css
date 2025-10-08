@@ -1,0 +1,119 @@
+body{
+    background-color: rgb(248, 223, 189);
+    margin: 80PX;
+
+    
+    
+}
+
+
+.med{
+    margin:20PX;
+    
+    
+}
+.tip{
+    margin-top: 8PX;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7PX;
+    
+}
+.num{
+    margin-top: 20PX;
+    display: flex;
+    flex-direction: column;
+    width: 300PX;
+    gap: 7PX;
+}
+.bro{
+    width: 70PX;
+    height: 26PX;
+    background-color: #88caff;
+     border-radius: 5PX;
+}
+.custom{
+    width: 70PX;
+    height: 26PX;
+     border-radius: 5PX;
+     
+}
+.baba{
+    width: 70PX;
+    height: 26PX;
+     background-color:#88caff;
+      border-radius: 5PX;
+}
+.medo{
+    width: 70PX;
+    height: 26PX;
+     background-color: #88caff;
+      border-radius: 5PX;
+}
+.mama{
+    width: 70PX;
+    height: 26PX;
+     background-color: #88caff;
+      border-radius: 5PX;
+}
+.kh{
+    width: 70PX;
+    height: 26PX;
+     background-color:#88caff;
+     border-radius: 5PX;
+}
+.pad{
+    display: flex;
+    flex-direction: column;
+    width:300PX ;
+    gap: 7PX;
+}
+.mouad{
+    margin-top: 20PX;
+}
+.left{
+    width: 300PX;
+    height: 230PX;
+    background-color:#88caff;
+    border-radius: 10PX; 
+    padding: 40PX;
+    box-shadow: 0 10PX 14PX rgb(255, 255, 255);
+}
+
+section{
+    display: flex;
+    justify-content: center;
+    margin: 30Â¨PX;
+    gap: 100PX;
+}
+h3{
+    margin-top: 30px;
+   margin-bottom: 0px;
+   text-shadow: 0 1PX 5PX #087ad8;
+    
+    
+}
+
+
+p{
+    margin-top: 0px; 
+    text-shadow: 0 1PX 5PX #000000;
+}
+.amount{
+    display: flex;
+    justify-content: space-between;
+    gap: 1PX;
+}
+
+.jad{
+    box-shadow: 0 6PX 12PX #087ad8;
+    border: none;
+    justify-content: center;
+    width: 250PX;
+    height: 40PX;
+    margin: 25PX;
+    padding: 10PX;
+   background-color:#88caff;
+   
+
+}   
